@@ -1,2 +1,2 @@
-![CRC_pages-to-jpg-0001](https://user-images.githubusercontent.com/75195979/218334326-869e4737-f50b-4bd9-b367-3be7aa1662ce.jpg)
-![CRC_pages-to-jpg-0002](https://user-images.githubusercontent.com/75195979/218334331-f701459c-6f54-4f49-b1d7-d600f5416121.jpg)
+![CRC_page-0001](https://user-images.githubusercontent.com/75195979/218334406-60e6b667-1af2-46ea-886b-0a18ddaee81f.jpg)
+![CRC_page-0002](https://user-images.githubusercontent.com/75195979/218334411-09e99295-3142-49fd-9679-e625fd6190f3.jpg)
