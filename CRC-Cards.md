@@ -1,4 +1,9 @@
-| Command | Description |
-| ------| ------- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Camera                                                                                                                                                                       |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ·       Capture the QR Code, and let the player decide whether to retake the photo or save it.
+
+·        Compress the image so that large files are not stored in a database | ·      QR Code
+
+·      Player
+
+·      Database |
