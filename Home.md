@@ -1,7 +1,5 @@
 Welcome to the QR-Go-Gotta-Scan-Em-All wiki!
 
-Welcome to the QR-Go-Gotta-Scan-Em-All wiki!
-
 Meeting 1:
 
 Using Markdown for HTML (For CRC cards finalization)
