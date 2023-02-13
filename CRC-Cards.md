@@ -1,4 +1,4 @@
-# Camera
+## Camera
 | Responsibilities | Collaborators |
 |------------------|---------|
 | Capture the QR Code, and let the player decide whether to retake the photo or save it. | QR Code |
