@@ -18,9 +18,9 @@
 
 --- Meeting 5 ---
 
--- Merge the player collection with the PokemonCaught collection.
--- Do this by making an array in Player collection that is an array of Maps:
--- Put leaderboard stats into each player or make new collection for it (further discussion)
+1) Merge the player collection with the PokemonCaught collection.
+2) Do this by making an array in Player collection that is an array of Maps:
+3) Put leaderboard stats into each player or make new collection for it (further discussion)
 Player
 {
     playerID:
@@ -39,26 +39,26 @@ Player
     ]
 }
 
-Dave:
+> Dave:
 -- Making the Code for all the database collections (Hrishi is a helper) 
 -- Querying from each database collection (Hrishi is a helper) 
 -- Displaying all the information on the GUI (Hrishi is a helper)
 -- Make a player leaderboard class 
 
-Safwan: 
+> Safwan: 
 -- Polishing the XML files 
 -- Debug image not showing up
 -- Make a Dialog fragment for confirmation when Pokemon are deleted 
 -- Testing (Pair program with Farel). 
 
-Farel:
+> Farel:
 -- Leaderboard 
 -- Player Search 
 -- Testing 
 
-Hrishi:
+> Hrishi:
 -- Remaining GUI Pieces (Leaderboard GUI, fix GUI bugs, design for the visual representation and names)
 -- UML  
 
-Pairwise programming help:
+> Pairwise programming help:
 https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors
