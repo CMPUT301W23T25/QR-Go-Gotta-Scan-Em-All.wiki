@@ -1,4 +1,5 @@
 --- Meeting 4 ---
+
 1) Define project description to the dashboard 
 2) Add a checklist of the pull request
 3) review pull requests
@@ -16,8 +17,10 @@
 ![CollectionsImg](https://user-images.githubusercontent.com/90827405/224921780-3f9cb129-e098-48e3-b2f6-d2ade6777a5c.PNG)
 
 --- Meeting 5 ---
+
 -- Merge the player collection with the PokemonCaught collection.
 -- Do this by making an array in Player collection that is an array of Maps:
+-- Put leaderboard stats into each player or make new collection for it (further discussion)
 Player
 {
     playerID:
@@ -40,6 +43,7 @@ Dave:
 -- Making the Code for all the database collections (Hrishi is a helper) 
 -- Querying from each database collection (Hrishi is a helper) 
 -- Displaying all the information on the GUI (Hrishi is a helper)
+-- Make a player leaderboard class 
 
 Safwan: 
 -- Polishing the XML files 
