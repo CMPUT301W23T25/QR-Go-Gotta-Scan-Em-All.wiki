@@ -14,3 +14,47 @@
 > Diagram of the collections 
 3.) Query plans (Dave and Hrishi )
 ![CollectionsImg](https://user-images.githubusercontent.com/90827405/224921780-3f9cb129-e098-48e3-b2f6-d2ade6777a5c.PNG)
+
+--- Meeting 5 ---
+-- Merge the player collection with the PokemonCaught collection.
+-- Do this by making an array in Player collection that is an array of Maps:
+Player
+{
+    playerID:
+    username:
+    caughtPokemon: [
+        {
+            pokemonID: …,
+            location: …,
+            photo: …,
+        },
+        {
+            pokemonID: …,
+            location: …,
+            photo: …,
+        },
+    ]
+}
+
+Dave:
+-- Making the Code for all the database collections (Hrishi is a helper) 
+-- Querying from each database collection (Hrishi is a helper) 
+-- Displaying all the information on the GUI (Hrishi is a helper)
+
+Safwan: 
+-- Polishing the XML files 
+-- Debug image not showing up
+-- Make a Dialog fragment for confirmation when Pokemon are deleted 
+-- Testing (Pair program with Farel). 
+
+Farel:
+-- Leaderboard 
+-- Player Search 
+-- Testing 
+
+Hrishi:
+-- Remaining GUI Pieces (Leaderboard GUI, fix GUI bugs, design for the visual representation and names)
+-- UML  
+
+Pairwise programming help:
+https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors
