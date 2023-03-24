@@ -62,3 +62,13 @@ Player
 
 > Pairwise programming help:
 https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors
+
+--Meeting 6--
+-Get rid of the location, photo attributes from the Pokemon class
+-Finish the intent tests 
+-Store both city and latitude and longitude in Pokemon  
+-Make a PokemonInformation class, takes in Pokemon object, Location (longitude and latitude), City, Image (ByteArray)
+-Make Project public
+-Close all completed issues
+-Use keyword in pull requests to close it 
+
