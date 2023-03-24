@@ -64,11 +64,11 @@ Player
 https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors
 
 --Meeting 6--
--Get rid of the location, photo attributes from the Pokemon class
--Finish the intent tests 
--Store both city and latitude and longitude in Pokemon  
--Make a PokemonInformation class, takes in Pokemon object, Location (longitude and latitude), City, Image (ByteArray)
--Make Project public
--Close all completed issues
--Use keyword in pull requests to close it 
+-Get rid of the location, photo attributes from the Pokemon class<br>
+-Finish the intent tests<br>
+-Store both city and latitude and longitude in Pokemon<br>  
+-Make a PokemonInformation class, takes in Pokemon object, Location (longitude and latitude), City, Image (ByteArray)<br>
+-Make Project public<br>
+-Close all completed issues<br>
+-Use keyword in pull requests to close it<br>
 
