@@ -72,3 +72,17 @@ https://docs.github.com/en/pull-requests/committing-changes-to-your-project/crea
 -Close all completed issues<br>
 -Use keyword in pull requests to close it<br>
 
+--Pokemon List--<br>
+1) Normal, Electric, Ghost, Water
+2) 
+Normal: Meowth, Evee, Snorlax, Ditto, Kangaskhan, Tauros, Bidoof, Null
+Electric: Pikachu, Raichu, Jolteon, Raikou, Bellibolt, Electrode, Electivire, Zeraora
+Ghost: Gengar, Dusknoir, Cofagrigus, Sinistea, Spectrier, Giratina, Palossand, Mimikyu, 
+Water: Blastoise, Psyduck, Golduck, Vaporeon, Wailord, Quaxly, Wiglett, Gyarados
+
+3) Mega, no mega 
+4) Cap or no cap
+5) Sunglasses or no sunglasses
+6) Sigma or not (give gun if sigma)
+
+
