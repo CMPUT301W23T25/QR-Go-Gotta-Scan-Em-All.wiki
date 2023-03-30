@@ -91,4 +91,5 @@ Water: Blastoise, Psyduck, Golduck, Vaporeon, Wailord, Quaxly, Wiglett, Gyarados
 3) Fix map location not showing (Vedd and Dave)
 4) Implement QR Global search with option to view near QR codes (Dave and Vedd) 
 5) Fix the UIs that Dave made (Hrishi)
+> For the demo present the parts that we made (split the workload equivialently)
 
