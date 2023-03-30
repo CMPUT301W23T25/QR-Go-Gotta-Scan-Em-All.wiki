@@ -85,4 +85,10 @@ Water: Blastoise, Psyduck, Golduck, Vaporeon, Wailord, Quaxly, Wiglett, Gyarados
 5) Sunglasses or no sunglasses
 6) Sigma or not (give gun if sigma)
 
+--Meeting 7--<br>
+1) ASCII Art (Hrishi and Dave)
+2) Testing (Farel and Safwan)
+3) Fix map location not showing (Vedd and Dave)
+4) Implement QR Global search with option to view near QR codes (Dave and Vedd) 
+5) Fix the UIs that Dave made (Hrishi)
 
